@@ -9,10 +9,10 @@
  * 再往 kinds 里加一行（weight 是出现概率，别超过 0.01 太多）。
  */
 import * as THREE from 'three';
-import { CONFIG, STATE } from './config.js?v=1';
-import { mainGroup, camera, clock } from './scene.js?v=1';
-import { Particle, particleSystem, registerInstancedMesh } from './particle.js?v=1';
-import { createGlowTexture } from './utils.js?v=1';
+import { CONFIG, STATE } from './config.js?v=2';
+import { mainGroup, camera, clock } from './scene.js?v=2';
+import { Particle, particleSystem, registerInstancedMesh } from './particle.js?v=2';
+import { createGlowTexture } from './utils.js?v=2';
 
 let star = null;
 let starGlow = null;
@@ -59,10 +59,10 @@ export function createTree() {
     // 权重：几乎全是星尘，只在枝头挂几颗小苹果点缀。
     // 装饰物再好看也是陪衬 —— 一多就把整棵树变成一堆果子，星尘的通透感全没了。
     const kinds = [
-        { type: 'SPARK_PINK', geo: geo.spark, mat: mat.pink,  weight: 0.50, scale: [0.16, 0.33] },
-        { type: 'SPARK_GOLD', geo: geo.spark, mat: mat.gold,  weight: 0.34, scale: [0.15, 0.3] },
-        { type: 'GEM',        geo: geo.gem,   mat: mat.gem,   weight: 0.14, scale: [0.18, 0.34] },
-        { type: 'APPLE',      geo: geo.apple, mat: mat.apple, weight: 0.006, scale: [0.6, 0.85] },
+        { type: 'SPARK_PINK', geo: geo.spark, mat: mat.pink,  weight: 0.62, scale: [0.16, 0.33] },
+        { type: 'SPARK_GOLD', geo: geo.spark, mat: mat.gold,  weight: 0.22, scale: [0.15, 0.3] },
+        { type: 'GEM',        geo: geo.gem,   mat: mat.gem,   weight: 0.12, scale: [0.18, 0.34] },
+        { type: 'APPLE',      geo: geo.apple, mat: mat.apple, weight: 0.02, scale: [0.6, 0.85] },
     ];
 
     // InstancedMesh 的容量必须提前确定，所以先掷骰子决定每种各有几个
