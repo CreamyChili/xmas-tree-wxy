@@ -2,8 +2,8 @@
 body {
     margin: 0;
     overflow: hidden;
-    background: radial-gradient(ellipse at 50% 40%, #2a0b12 0%, #1c1116 45%, #0d0a0e 100%);
-    background-color: #0d0a0e;
+    background: radial-gradient(ellipse at 50% 40%, #0a1526 0%, #081020 45%, #060d1c 100%);
+    background-color: #060d1c;
     font-family: 'Times New Roman', serif;
 }
 
@@ -17,7 +17,7 @@ body {
 #loader {
     position: absolute;
     inset: 0;
-    background: #08070a;
+    background: #04070f;
     z-index: 100;
     display: flex;
     flex-direction: column;
@@ -105,7 +105,7 @@ h1 {
 }
 
 .upload-btn {
-    background: rgba(24, 22, 28, 0.65);
+    background: rgba(8, 16, 30, 0.65);
     border: 1px solid rgba(223, 228, 236, 0.4);
     color: #dfe4ec;
     padding: 10px 20px;
@@ -229,7 +229,7 @@ input[type='file'] {
 
 /* 摄像头没开成：面板不隐藏，说明原因并给一个重试入口 */
 #webcam-wrapper.cam-off {
-    background: radial-gradient(120% 120% at 50% 0%, rgba(36, 28, 32, 0.96), rgba(8, 7, 10, 0.96));
+    background: radial-gradient(120% 120% at 50% 0%, rgba(12, 24, 40, 0.96), rgba(4, 8, 16, 0.96));
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -277,7 +277,7 @@ input[type='file'] {
     padding: 8px 18px;
     font: 500 12px/1 "Cinzel", serif;
     letter-spacing: 0.06em;
-    color: #1a1012;
+    color: #08101e;
     background: linear-gradient(92deg, #cfd6e2, #eaf0f8 45%, #d8402f 80%);
     border: 0;
     border-radius: 999px;
@@ -390,7 +390,7 @@ input[type='file'] {
     justify-content: center;
     padding: 28px;
     box-sizing: border-box;
-    background: radial-gradient(120% 80% at 50% 40%, rgba(34, 28, 32, 0.55), rgba(6, 2, 4, 0.9) 70%);
+    background: radial-gradient(120% 80% at 50% 40%, rgba(12, 22, 38, 0.55), rgba(6, 2, 4, 0.9) 70%);
     backdrop-filter: blur(3px);
     animation: fade-in 0.8s ease both;
     transition: opacity 0.6s ease;
@@ -413,7 +413,7 @@ input[type='file'] {
     text-align: center;
     border: 1px solid rgba(255, 200, 120, 0.35);
     border-radius: 14px;
-    background: linear-gradient(160deg, rgba(28, 26, 32, 0.92), rgba(8, 7, 10, 0.94));
+    background: linear-gradient(160deg, rgba(10, 20, 36, 0.92), rgba(4, 8, 16, 0.94));
     box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6), inset 0 0 42px rgba(150, 165, 190, 0.10);
 }
 
@@ -492,7 +492,7 @@ input[type='file'] {
     justify-content: center;
     padding: 24px;
     box-sizing: border-box;
-    background: rgba(10, 8, 12, 0.72);
+    background: rgba(6, 10, 18, 0.72);
     backdrop-filter: blur(6px);
     animation: fade-in 0.5s ease both;
 }
@@ -508,7 +508,7 @@ input[type='file'] {
     box-sizing: border-box;
     border: 1px solid rgba(223, 228, 236, 0.35);
     border-radius: 6px;
-    background: rgba(14, 12, 16, 0.9);
+    background: rgba(8, 12, 20, 0.9);
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
     text-align: center;
 }
